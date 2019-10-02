@@ -1,0 +1,1 @@
+The scRNA-tools database is represented in different ways on disk and in memory in the scRNA-tools app. The following sections explain the differences between the two. Understanding of the details should not be required to make submissions or changes to the database using the app but may be needed for developers working on the app itself.
