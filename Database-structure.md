@@ -2,9 +2,11 @@ The scRNA-tools database is represented in different ways on disk and in memory 
 
 # On disk
 
-The database is saved to disk as a series of TSV files in the `database/` directory. The structure of these files is similar to a traditional relational database but using plain text files makes it easier to record changes using `git`. The individual tables (files) and their fields are described below. Fields that are _italic_ are used as keys for joining tables.
+The database is saved to disk as a series of TSV files in the `database/` directory. The structure of these files is similar to a traditional relational database but using plain text files makes it easier to record changes using `git`. The individual tables (files) and their fields are described below. Fields that are _italic_ are used as keys for joining tables. The relationships bewteen the tables are shown in the following diagram:
 
- ## Tools (`tools.tsv`)
+[[img/database-disk.png]]
+
+## Tools (`tools.tsv`)
 
 Describes individual tool entries.
 
