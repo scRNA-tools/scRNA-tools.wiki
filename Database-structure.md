@@ -6,7 +6,9 @@ The database is saved to disk as a series of TSV files in the `database/` direct
 
 [[img/database-disk.png]]
 
-## Tools (`tools.tsv`)
+## Tables
+
+### Tools (`tools.tsv`)
 
 Describes individual tool entries.
 
@@ -18,7 +20,7 @@ Describes individual tool entries.
 * Added - Date the tool was added to the database (YYYY-MM-DD format).
 * Updated - Date the tool entry was last updated (YYYY-MM-DD format).
 
-## References (`references.tsv`)
+### References (`references.tsv`)
 
 Details for references (preprints and publications) associated with tools.
 
@@ -27,11 +29,8 @@ Details for references (preprints and publications) associated with tools.
 * Preprint - Whether the reference is a preprint (TRUE/FALSE)?
 * Date - Publication date.
 * Title - Reference title.
-* Citations - Number of citations.
-* Timestamp - Last time the number of citations for this reference was checked (YYYY-MM-DDTHH:MM:SSZ format).
-* Delay - Number of days until the number of citations for this reference should be rechecked.
 
-## Categories (`categories.tsv`)
+### Categories (`categories.tsv`)
 
 Details of analysis tasks used to categories tools.
 
@@ -39,7 +38,7 @@ Details of analysis tasks used to categories tools.
 * Phase - Analysis phase associated with the category (as described in the scRNA-tools publication).
 * Description - Longer description of the category.
 
-## Repositories (`repositories.tsv`)
+### Repositories (`repositories.tsv`)
 
 Software repositories associated with tools. Missing values are represented with `NA`s.
 
@@ -50,7 +49,7 @@ Software repositories associated with tools. Missing values are represented with
 * Conda - Associated Conda repository name.
 * GitHub - Associated GitHub repository name.
 
-## Ignored (`ignored.tsv`)
+### Ignored (`ignored.tsv`)
 
 Repositories that have been incorrectly matched with a tool and should not be checked again.
 
@@ -58,25 +57,38 @@ Repositories that have been incorrectly matched with a tool and should not be ch
 * Type - Type of the repository (e.g. Bioc, CRAN, PyPI etc.).
 * Name - Name of the repository.
 
-## DOI index (`doi-idx.tsv`)
+### DOI index (`doi-idx.tsv`)
 
 Mapping between tools and DOIs.
 
 * _Tool_ - Name of the tool.
 * _DOI_ - Digital Object Identifier for reference.
 
-## Category index (`categories-idx.tsv`)
+### Category index (`categories-idx.tsv`)
 
 Mapping between tools and categories.
 
 * _Tool_ - Name of the tool.
 * _Category_ - Name of the category.
 
-## Packages cache (`packages-cache.tsv`)
+## Caches
 
-This table is not strictly a part of the database but is a list of all the packages available in various software repositories. As it is quite large and is updated frequently it is not stored in the `git` repository and is downloaded as needed.
+The cache tables are not strictly part of the database but are used when making changes or building the website locally. They hold information that is updated frequently by external sources so is difficult to include in the database. They are not included in the `git` repository but are download and updated as needed.
+
+### Packages cache (`packages-cache.tsv`)
+
+The packages caches is a list of all the packages available in various software repositories.
 
 * Repository - Repository ID (Name@Type format).
 * Name - Name of the package in the repository.
 * Type - Repository type (e.g. Bioc, CRAN, PyPI etc.)
 * Added - Timestamp when the package was first added to the cache (YYYY-MM-DDTHH:MM:SSZ format).
+
+### Citations cache (`citations-cache.tsv`)
+
+Citations associated with tool references. The timestamp and delay are used to make updating citations more efficient when building the website locally during development. References that are cited more often will be checked more frequently and those that are not cited will not be checked as often. Becuase this is not stored in `git` all citations are checked during production builds of the website.
+
+* _DOI_ - Digital Object Identifier for reference.
+* Citations - Number of citations.
+* Timestamp - Last time the number of citations for this reference was checked (YYYY-MM-DDTHH:MM:SSZ format).
+* Delay - Number of days until the number of citations for this reference should be rechecked.
