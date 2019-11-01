@@ -13,7 +13,7 @@ Where command is the task you want to complete (described below). Run `./scrnato
 
 # Commands
 
-The app has commands for performing various tasks. While they are briefly described here you should refer to the individual wiki pages before contributing to the database.
+The app has commands for performing various tasks. While they are briefly described here you also should refer to the contributing to the database page.
 
 ## Add
 

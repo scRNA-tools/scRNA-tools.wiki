@@ -1,0 +1,56 @@
+This page goes through the steps for adding a new tool to the database. It assumes you have already set up the repository as described on the setting up page.
+
+# 0 - Update database
+
+Before making any changes it is important to make sure you have the most recent version of the database. To do this run the following `git` commands:
+
+```bash
+git fetch upstream
+git rebase upstream/master
+```
+
+If there are any conflicts these should be resolved before continuing.
+
+# 1 - Make your contributions
+
+You can now make your contributions to the database.
+
+> **Note:** You may be asked to check matching package repositories. See the checking repositories section of the scRNA-tools app page for more details.
+
+## Adding tools
+
+To add a new tool run the following command:
+
+```bash
+./scrnatools add
+```
+
+Follow the prompts to add the required information. The app should make sure that what you have added is correct. If you are unsure at any stage have a look at existing entries on the website (or by using `./scrnatools search`) or contact the scRNA-tools team.
+
+When you have finished adding the tool you will be asked to confirm the information is correct. If you notice something is not quite right enter `n` and you will be able to update it. After you are happy with everything enter `y` and the tool will be saved to the database. A `git` commit will then be performed with a template message. Most of the information should already be completed for you but please edit the description if necessary so that it is not too long (~80 characters) and is on a single line.
+
+## Updating a tool
+
+To update an existing tool run the following command:
+
+```bash
+./scrnatools update
+```
+
+Enter the name of the tool you want to update (you can also supply it directly to the command above). Follow the prompts to select which information you want to update. You can continue to update multiple fields until you are done. The app should make sure that what you have updated is correct. If you are unsure at any stage have a look at existing entries on the website (or by using `./scrnatools search`) or contact the scRNA-tools team.
+
+When you have finished updating the tool you will be asked to confirm the information is correct. If you notice something is not quite right enter `n` and you will be able to update it. After you are happy with everything enter `y` and the tool will be saved to the database. A `git` commit will then be performed with a template message. Please edit the section in the template to describe what you have changed, making sure you include the name of the tool.
+
+# 2 - Make a pull request
+
+> If you have not made all your changes in one session please run the commands in step 0 to make sure you have the most recent version of the database before performing this step.
+
+Push the changes you have made to your fork on GitHub:
+
+```bash
+git push origin master
+```
+
+Open the web page for your fork in your browser. There should be a banner saying that you have made changes and suggesting you make a pull request. Click the green "Create Pull Request" button and enter a small description of the changes you have made. Submit the pull request. The scRNA-tools teams should get back to you quickly to accept your changes or let you know if there is anything else you need to do.
+
+That's it, you have just contributed to the scRNA-tools database!
