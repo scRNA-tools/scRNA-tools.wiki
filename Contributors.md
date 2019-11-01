@@ -4,9 +4,9 @@ The scRNA-tools database was conceived and developed in the [Oshlack bioinformat
 
 The current core members of the scRNA-tools team are:
 
-* [@lazappi]
-* [@breons]
-* [@sbwilson91]
+* [@lazappi](https://github.com/lazappi)
+* [@breons](https://github.com/breons)
+* [@sbwilson91](https://github.com/sbwilson91)
 
 # Contributors
 
