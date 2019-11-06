@@ -5,8 +5,9 @@ This page goes through the steps for adding a new tool to the database. It assum
 Before making any changes it is important to make sure you have the most recent version of the database. To do this run the following `git` commands:
 
 ```bash
-git fetch upstream
-git rebase upstream/master
+git fetch upstream         # Get updates from the main repository
+git rebase upstream/master # Add updates to your repository
+git push origin master     # Push your local repository to GitHub
 ```
 
 If there are any conflicts these should be resolved before continuing.
