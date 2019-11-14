@@ -38,3 +38,4 @@ These people have added new tools, updated existing entries in the database
 [@agitter](https://github.com/agitter),
 [@kant](https://github.com/kant),
 [@amcdavid](https://github.com/amcdavid),
+[@falexwolf](https://github.com/falexwolf),
