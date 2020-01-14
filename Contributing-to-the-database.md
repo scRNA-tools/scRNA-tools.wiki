@@ -42,6 +42,18 @@ Enter the name of the tool you want to update (you can also supply it directly t
 
 When you have finished updating the tool you will be asked to confirm the information is correct. If you notice something is not quite right enter `n` and you will be able to update it. After you are happy with everything enter `y` and the tool will be saved to the database. A `git` commit will then be performed with a template message. Please edit the section in the template to describe what you have changed, making sure you include the name of the tool.
 
+## Checking repositories
+
+To check whether any new package repositories can be found for existing tools run:
+
+```bash
+./scrnatools check
+```
+
+This command will check if any repositories with similar names can be found for each tool and ask you to confirm if they are correct by entering `y` or `n`. Make sure you check the website for that repository before making a decision. If you confirm a new repository it will be added to the database and commited. Please edit the commit message to add the type of repository (e.g. CRAN, PyPI, Bioconductor). At the end of the process there will be a final commit to capture any ignored repositories. Please remove the datestamp in this message.
+
+Running the `check` command is not required for all changes so feel free to skip it if you don't feel comfortable confirming repositories.
+
 # 2 - Make a pull request
 
 > If you have not made all your changes in one session please run the commands in step 0 to make sure you have the most recent version of the database before performing this step.
