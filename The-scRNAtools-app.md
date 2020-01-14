@@ -9,7 +9,7 @@ After following the setup instructions the app can be run like so:
 ```
 Where command is the task you want to complete (described below). Run `./scrnatools --help` to see the possible commands and options.
 
-> **Note:** We recommend running the app using `./scrnatools` within the scRNA-tools repository directory rather than adding it to your `PATH` as it is only designed to work inside this directroy and makes assumptions about where files are located.
+> **Note:** We recommend running the app using `./scrnatools` within the scRNA-tools repository directory rather than adding it to your `PATH` as it is only designed to work inside this directory and makes assumptions about where files are located.
 
 # Commands
 
@@ -39,6 +39,15 @@ The `update` command is used to update a tool in the database. If you have not s
 
 The `search` command looks for a tool in the database. If a single matching tool is found the details for that tool are printed, if multiple tools with similar names are found then just the names are returned.
 
+## Check
+
+> **Usage:** `./scrnatools check [--all]`
+>
+> **Options:**
+>   * `--all` - Whether to check all repositories (not just the new ones)
+
+The `check` command checks to see if any of the tools currently in the database match any packages recently added to some major software repositories. If any matches are found you will be asked to confirm whether or not they are correct. Please take a look at the package page on the repository website before making a decision.
+
 ## Build
 
 > **Usage:** `./scrnatools build`
@@ -67,11 +76,7 @@ The `restore` command is the opposite of `archive`. It takes a tool that has bee
 
 > **Usage:** `./scrnatools stats [--plot]`
 >
-> **Arguments:**
+> **Options:**
 >   * `--plot` - Whether to show plots
 
 The `stats` command prints some basic statistics about the database. If the `--plots` flag is set it also print some ASCII plots, similar to the analysis plots on the website.
-
-# Checking repositories
-
-When the `add` or `update` command is called a check is first performed to see if any of the tools currently in the database match any packages recently added to some major software repositories. If any matches are found you will be asked to confirm whether or not they are correct. Please take a look at the package page on the repository website before making a decision.
