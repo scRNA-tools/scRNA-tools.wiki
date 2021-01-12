@@ -1,4 +1,4 @@
-The scRNA-tools app is an `R` command line application for interacting with the scRNA-tools database. It is designed to make it easy to contribute to the database while maintaining database integrity. The app is also used to build the scRNA-tools website.
+The scRNA-tools app is an `R` command-line application for interacting with the scRNA-tools database. It is designed to make it easy to contribute to the database while maintaining database integrity. The app is also used to build the scRNA-tools website.
 
 # Running the app
 
@@ -19,7 +19,7 @@ The app has commands for performing various tasks. While they are briefly descri
 
 > **Usage:** `./scrnatools add`
 
-The `add` command is used to add a new tool to the database. It will take you through a series of prompts asking for the required information. The inbuilt checks should make sure that the information you supply matches what the database expects. At the end of the process the new tool will be saved to the database and the changes commited.
+The `add` command is used to add a new tool to the database. It will take you through a series of prompts asking for the required information. The inbuilt checks should make sure that the information you supply matches what the database expects. At the end of the process the new tool will be saved to the database and the changes committed.
 
 ## Update
 
@@ -80,3 +80,16 @@ The `restore` command is the opposite of `archive`. It takes a tool that has bee
 >   * `--plot` - Whether to show plots
 
 The `stats` command prints some basic statistics about the database. If the `--plots` flag is set it also print some ASCII plots, similar to the analysis plots on the website.
+
+## Categories
+
+> **Usage:** `./scrnatools categories`
+
+The `categories` command prints the current categories in the database and their descriptions.
+
+## Add category
+
+> **Usage:** `./scrnatools add_category`
+
+The `add_category` command is used to add a new category to the database. It will take you through a series of prompts asking for the required information. The inbuilt checks should make sure that the information you supply matches what the database expects. At the end of the process the new category will be saved to the database and the changes committed. **NOTE:** Additional changes will need to be manually made to the website before the new category is properly displayed.
+
