@@ -20,7 +20,7 @@ The scRNA-tools app is written using the `R` language but no knowledge of `R` is
 
 # 1 - Fork and clone
 
-Once you have the dependencies installed the first step is to fork and clone the the scRNA-tools repository. Forking creates your own personal copy of the repository on GitHub. To fork the repository go to https://github.com/Oshlack/scRNA-tools and click the "Fork" button in the top right corner.
+Once you have the dependencies installed the first step is to fork and clone the the scRNA-tools repository. Forking creates your own personal copy of the repository on GitHub. To fork the repository go to https://github.com/scRNA-tools/scRNA-tools and click the "Fork" button in the top right corner.
 
 Once you have your own fork you need to copy it to your local computer in order to make changes. This is done using the `git clone` command. Go to the GitHub page for your new fork and click the green "Clone or download" button and copy the link shown. On you local computer then run the `git clone` command which will look something like this (where `YOUR_USERNAME` is your GitHub username):
 
