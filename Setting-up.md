@@ -52,7 +52,7 @@ If everything has worked correctly you should be able to see the help for the ap
 ./scrnatools --help
 ```
 
-If the setup fails when installing `R` dependencies (usually on Windows) then the simplest solution is often to install them using `RStudio`. Open `RStudio` and select `File > New Project... > Existing Directory` and navigate to your scRNA-tools directory. After the project has opened run `packrat::restore()`. Once the initial install is complete everything else should
+If the setup fails when installing `R` dependencies (usually on Windows) then the simplest solution is often to install them using `RStudio`. Open `RStudio` and select `File > New Project... > Existing Directory` and navigate to your scRNA-tools directory. After the project has opened run `renv::restore()`. Once the initial install is complete everything else should
 work from the command line.
 
 # 3 - Contribute to the database!
