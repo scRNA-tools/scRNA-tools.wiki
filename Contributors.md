@@ -1,12 +1,7 @@
 # The scRNA-tools team
 
 The scRNA-tools database was conceived and developed in the [Oshlack bioinformatics lab](http://oshlacklab.com/) in Melbourne, Australia.
-
-The current core members of the scRNA-tools team are:
-
-* [@lazappi](https://github.com/lazappi)
-* [@breons](https://github.com/breons)
-* [@sbwilson91](https://github.com/sbwilson91)
+It is maintained by people around the world including in the [Theis lab](https://www.helmholtz-muenchen.de/icb/research/groups/machine-learning/overview/index.html) at the [Institute for Computational Biology](https://www.helmholtz-muenchen.de/icb/index.html) in Munich, Germany.
 
 # Contributors
 
@@ -26,8 +21,7 @@ database or website:
 * [@katrinleinweber](https://github.com/katrinleinweber) - Switch to preferred
   resolver for DOI links
 
-These people have added new tools, updated existing entries in the database
-(via GitHub) or made other minor contributions:
+These people have added new tools, updated existing entries in the database (via GitHub) or made other minor contributions (see the [contributors pages](https://github.com/scRNA-tools/scRNA-tools/graphs/contributors) for a more up to date list):
 
 [@nsalomonis](https://github.com/nsalomonis),
 [@TomSmithCGAT](https://github.com/TomSmithCGAT),
@@ -39,3 +33,5 @@ These people have added new tools, updated existing entries in the database
 [@kant](https://github.com/kant),
 [@amcdavid](https://github.com/amcdavid),
 [@falexwolf](https://github.com/falexwolf),
+[@sbwilson91](https://github.com/sbwilson91),
+[@iustin94](https://github.com/iustin94),
