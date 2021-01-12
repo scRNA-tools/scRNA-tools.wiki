@@ -1,4 +1,4 @@
-Tools are classified into categories indicating if they have a particular function. These are the most subjective part of the database and it can often be difficult to classify what a tool does. They are also the most likely to be inaccurate as software is frequently updated and it is hard to judge all the functions a package has without making significant use of it. Brief descriptions of the categories are below.
+Tools are classified into categories indicating if they have a particular function. These are the most subjective part of the database and it can often be difficult to classify what a tool does. They are also the most likely to be inaccurate as software is frequently updated and it is hard to judge all the functions a package has without making significant use of it. Brief descriptions of the categories are below. The most current categories and descriptions can be found on the website or by running `./scrnatools categories`.
 
 * **Assembly** - Can it perform assembly?
 * **Alignment** - Does it align reads to a reference?
