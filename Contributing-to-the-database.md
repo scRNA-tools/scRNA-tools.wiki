@@ -1,5 +1,18 @@
 This page goes through the steps for adding a new tool to the database. It assumes you have already set up the repository as described on the setting up page.
 
+> **A note on committing**
+>
+> To maintain a record of changes to the database we typically make a commit after each change.
+> This process is semi-automated and the scRNA-tools app will pre-fill a commit message for you.
+> Please follow the instructions in this template.
+> In many cases you will need to make small changes to this message to fill in some information such as the name of a software repository.
+> Even when all the information is provided it is **important to edit the message** in some meaningful way (not whitespace).
+> If you don't the commit will fail and the template message will be lost.
+> This is not the end of the world but it does mean you will have to complete it from scratch.
+>
+> Commit messages that start with "New tool:" or "Update:" will be automatically tweeted from the scRNA-tools [Twitter account](https://twitter.com/scRNAtools).
+> For this reason it is important to make sure they are Twitter appropriate by following the template.
+
 # 0 - Update database
 
 Before making any changes it is important to make sure you have the most recent version of the database. To do this run the following `git` commands:
