@@ -31,3 +31,4 @@ Tools are classified into categories indicating if they have a particular functi
 * **Visualisation** - Does it do some kind of visualisation? (showing how to make a plot using `ggplot` or `matplotlib` is not sufficient)
 * **Interactive** - Does it have some kind of interactive component or a GUI?
 * **Simulation** - Does it have functions for simulating scRNA-seq data?
+* **Perturbations** - Does it analyse perturbations such as drugs or gene editing?
